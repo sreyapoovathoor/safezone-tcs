@@ -1,0 +1,24 @@
+/* Services section styles (separate file) */
+.services-section{padding:4rem 0;background:linear-gradient(180deg,#ffffff,#f7fbff)}
+.services-header{text-align:center;margin-bottom:2rem}
+.services-header h2{font-size:1.8rem;margin:0}
+.services-header .muted{color:var(--muted);margin-top:.5rem}
+
+.services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;align-items:stretch}
+.service-card{background:linear-gradient(180deg,rgba(255,255,255,0.9),#ffffff);border-radius:12px;padding:1.25rem;box-shadow:0 10px 30px rgba(11,105,255,0.04);transition:transform .28s cubic-bezier(.2,.9,.2,1),box-shadow .28s}
+.service-card:hover{transform:translateY(-8px);box-shadow:0 22px 40px rgba(11,105,255,0.08)}
+.service-icon{width:56px;height:56px;background:linear-gradient(135deg,rgba(11,105,255,0.12),rgba(0,199,167,0.06));border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:.75rem}
+.service-card h3{margin:0;font-size:1.05rem}
+.service-card p{color:var(--muted);font-size:.95rem;margin:.5rem 0 1rem}
+.card-link{color:var(--brand);font-weight:600;text-decoration:none}
+
+.services-cta{display:flex;gap:.75rem;justify-content:center;margin-top:1.75rem}
+
+@media (max-width:1100px){
+    .services-grid{grid-template-columns:repeat(2,1fr)}
+}
+
+@media (max-width:700px){
+    .services-grid{grid-template-columns:1fr}
+    .service-card{padding:1rem}
+}
